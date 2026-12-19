@@ -1,0 +1,1616 @@
+From: placement.cell@college.ac.in
+Subject: [Campus Drive] Registration Open: Corvanta Tech - GET & SDE Intern (2027 Batch)
+
+Dear Students,
+
+Corvanta Technologies is conducting an on-campus recruitment drive for the 2027 graduating batch. Interested and eligible students are requested to register before the deadline.
+
+Company Name: Corvanta Technologies
+Role Offered: Graduate Engineer Trainee (GET) / SDE Intern
+Job Location: Bengaluru / Hyderabad (Hybrid)
+
+Eligibility Criteria:
+- Degree & Branch: B.Tech / M.Tech (CSE, IT, ECE, EE)
+- Academic Criteria: Minimum 65% or 6.5 CGPA in 10th, 12th, and current degree
+- Backlogs: No active backlogs allowed at the time of application
+
+Compensation & Terms:
+- Internship Stipend: ₹35,000 / month (6 months, Jan–June 2027)
+- Full-Time CTC (post-PPO): ₹12.5 LPA (₹10 LPA Fixed + ₹1.5 LPA Variable + ₹1 LPA Joining Bonus)
+- Bond / Service Agreement: None
+
+Selection Process & Tentative Schedule:
+1. Pre-Placement Talk (Mandatory): 24th December 2026, 11:00 AM (Main Auditorium)
+2. Online Coding Assessment: 26th December 2026, 6:00 PM – 8:00 PM
+3. Technical & HR Interviews: 4th January 2027 (Shortlisted candidates only)
+
+How to Apply:
+Register on the Superset portal AND fill the T&P Google Form below:
+Link: https://forms.gle/example-link
+Registration Deadline: 22nd December 2026, 5:00 PM sharp. No late requests will be entertained.
+
+Regards,
+Dr. A. Kulkarni
+Training and Placement Cell
+
+\========================================
+
+From: placement.office\@vit.ac.in\
+Subject: Campus Recruitment Drive | Google India | Software Engineer Intern – Summer 2027
+
+Dear Students,
+
+Google India has announced its Summer Internship recruitment drive for the 2027 batch. Eligible students interested in software development opportunities are invited to register.
+
+**Position:** Software Engineering Intern\
+**Location:** Bengaluru / Hyderabad\
+**Duration:** 10–12 weeks\
+**Stipend:** ₹1,25,000 per month
+
+**Eligibility Criteria:**
+
+- B.Tech students graduating in 2027.
+- Branches: CSE, IT, CSE (AIML), ECE.
+- Minimum CGPA: 8.0.
+- No active backlogs.
+- Strong understanding of Data Structures and Algorithms.
+
+**Selection Process:**
+
+1. Online coding assessment.
+2. Technical interviews (2 rounds).
+3. Googleyness and leadership interview.
+
+Interested candidates must complete the registration through the university placement portal by 24 December 2026, 5:00 PM.
+
+The online assessment is tentatively scheduled for 28 December 2026.
+
+Regards,\
+University Career Development Centre
+
+\\========================================
+
+From: careers\@novatechsystems.in\
+Subject: Internship Opportunity – Python Developer Intern | Novatech Systems
+
+Hello Students,
+
+Novatech Systems is looking for enthusiastic Python Developer Interns to join its engineering team.
+
+**Role:** Python Developer Intern\
+**Location:** Remote\
+**Duration:** 6 Months\
+**Stipend:** ₹15,000/month
+
+**Requirements:**
+
+- Basic knowledge of Python programming.
+- Familiarity with Flask or Django.
+- Understanding of SQL and REST APIs.
+- Good problem-solving skills.
+
+Students from CSE, IT, AIML and related branches can apply. Candidates with personal projects or GitHub repositories will be preferred.
+
+Selected interns may receive a full-time employment opportunity based on their performance.
+
+Last date to apply: 26 December 2026.
+
+Submit your updated resume to careers\@novatechsystems.in with the subject "Python Internship Application".
+
+Best Regards,\
+Recruitment Team\
+Novatech Systems
+
+\\========================================
+
+From: noreply\@amazon.jobs\
+Subject: Amazon SDE Intern – Online Assessment Invitation
+
+Dear Candidate,
+
+Thank you for applying to the Software Development Engineer Internship at Amazon.
+
+We are pleased to invite you to the next stage of our recruitment process.
+
+You are required to complete an online assessment containing:
+
+- Coding questions (Data Structures and Algorithms).
+- Problem-solving questions.
+- Work style assessment.
+
+**Assessment Details:**
+
+Assessment Date: 22 December 2026\
+Start Time: 10:00 AM IST\
+Duration: 120 minutes\
+Deadline: 23 December 2026, 11:59 PM IST
+
+Please ensure that you have a stable internet connection and a working webcam if required by the assessment platform.
+
+The assessment link will be sent separately to your registered email address.
+
+Candidates who successfully clear this round will be contacted regarding technical interview schedules.
+
+Regards,\
+Amazon University Talent Acquisition
+
+\\========================================
+
+From: recruitment\@adobe.com\
+Subject: Interview Scheduled – Adobe | Computer Science Intern
+
+Dear Applicant,
+
+Congratulations! You have successfully cleared the initial screening round for the Computer Science Internship at Adobe.
+
+We would like to schedule your first technical interview.
+
+**Interview Details:**
+
+Date: 29 December 2026\
+Time: 2:30 PM – 3:15 PM IST\
+Mode: Microsoft Teams\
+Position: Computer Science Intern
+
+The interview will primarily focus on:
+
+- Data Structures and Algorithms.
+- Object-Oriented Programming.
+- Database Management Systems.
+- Projects mentioned in your resume.
+
+Please join the meeting five minutes before the scheduled time. Keep your resume and identification document ready.
+
+Kindly confirm your availability by replying to this email.
+
+We wish you the very best!
+
+Regards,\
+University Recruiting Team\
+Adobe India
+
+\\========================================
+
+From: hr.campus\@infosys.com\
+Subject: Infosys Campus Hiring 2027 | Registration Now Open
+
+Dear Students,
+
+Infosys is inviting applications for its 2027 graduate recruitment programme.
+
+The following positions are available:
+
+1. Systems Engineer – ₹3.6 LPA
+2. Digital Specialist Engineer – ₹6.25 LPA
+3. Specialist Programmer – ₹9.5 LPA
+
+**Eligibility:**
+
+- B.E./B.Tech students graduating in 2027.
+- Eligible branches: CSE, IT, ECE, EEE and related computing disciplines.
+- Minimum 6.0 CGPA throughout academics.
+- No active backlogs.
+- No educational gap exceeding the company's permitted limit.
+
+**Recruitment Stages:**
+
+- Registration and resume screening.
+- Online aptitude and coding assessment.
+- Technical interview.
+- HR interview.
+
+Registration closes on 27 December 2026.
+
+Interested candidates are requested to register using the link shared on the university placement portal.
+
+Please ensure that all academic details are accurate before submission.
+
+Regards,\
+Campus Recruitment Team\
+Infosys Limited
+
+\\========================================
+
+From: ppt.coordinator\@vit.ac.in\
+Subject: Pre-Placement Talk – Microsoft India | 2027 Graduating Batch
+
+Dear Students,
+
+Microsoft will be conducting a pre-placement presentation for students interested in its upcoming Software Engineer recruitment process.
+
+**Session Details:**
+
+Date: 21 December 2026\
+Time: 4:00 PM – 5:00 PM\
+Venue: Anna Auditorium\
+Mode: Offline
+
+The session will cover:
+
+- Microsoft engineering culture.
+- Available graduate and internship opportunities.
+- Recruitment stages and evaluation criteria.
+- Expectations from software engineering candidates.
+- Employee experiences and career growth.
+
+Students from CSE, IT, AIML and ECE are encouraged to attend.
+
+Attendance is not mandatory for registration. However, students are advised to attend to understand the recruitment process.
+
+Regards,\
+Career Development Centre\
+VIT Chennai
+
+\\========================================
+
+From: talent.acquisition\@cloudmatrix.io\
+Subject: Congratulations! You Have Been Shortlisted – Data Analyst Intern
+
+Hi,
+
+We are happy to inform you that your application for the Data Analyst Intern position at CloudMatrix Technologies has been shortlisted.
+
+Our recruitment team reviewed your resume and academic profile and would like to move your application to the next stage.
+
+**Internship Details:**
+
+- Duration: 4 months.
+- Location: Hyderabad.
+- Stipend: ₹18,000/month.
+- Working Mode: Hybrid.
+
+The next stage will be a technical evaluation focusing on Python, SQL, statistics and basic data visualization.
+
+Your assessment invitation will be shared within the next 48 hours.
+
+Please keep checking your registered email address for further updates.
+
+Congratulations once again!
+
+Regards,\
+Talent Acquisition Team\
+CloudMatrix Technologies
+
+\\========================================
+
+From: offers\@tcs.com\
+Subject: TCS Recruitment – Provisional Offer Letter | 2027 Batch
+
+Dear Candidate,
+
+We are pleased to inform you that you have successfully completed all stages of the TCS recruitment process.
+
+Based on your performance in the aptitude assessment, technical interview and HR discussion, we are delighted to extend a provisional offer for the position of Assistant System Engineer.
+
+**Offer Summary:**
+
+Company: Tata Consultancy Services\
+Designation: Assistant System Engineer\
+Annual CTC: ₹3.6 LPA\
+Work Location: To be communicated during onboarding\
+Joining Period: July–September 2027
+
+Your formal offer letter and onboarding instructions will be available through the TCS NextStep portal.
+
+Please verify your personal and academic information and complete the required documentation by 5 January 2027.
+
+This offer is subject to successful completion of your degree and background verification.
+
+Congratulations on your achievement!
+
+Regards,\
+Talent Acquisition Team\
+Tata Consultancy Services
+
+\\========================================
+
+From: campus.recruitment\@techvanta.in\
+Subject: Reminder: Applications Closing Tomorrow – Full Stack Developer Internship
+
+Dear Students,
+
+This is a quick reminder that applications for the Full Stack Developer Internship at TechVanta Solutions will close tomorrow.
+
+**Position:** Full Stack Developer Intern\
+**Location:** Pune\
+**Stipend:** ₹20,000 per month\
+**Duration:** 6 months
+
+Required skills include HTML, CSS, JavaScript, React.js, Node.js and basic database knowledge.
+
+Students with a minimum CGPA of 7.0 and no active backlogs are eligible to apply.
+
+**Important Dates:**
+
+- Application Deadline: 20 December 2026.
+- Online Coding Test: 23 December 2026.
+- Interview Round: 28–29 December 2026.
+
+Applications received after the deadline will not be considered.
+
+Apply through the student placement portal.
+
+Regards,\
+Campus Hiring Team\
+TechVanta Solutions
+
+\\========================================
+
+From: hr.recruitment\@amazon.com\
+Subject: Amazon University Hiring | HR Discussion Invitation
+
+Hello,
+
+We are glad to inform you that you have successfully cleared the technical interview rounds for the Graduate Software Development Engineer position at Amazon.
+
+We would like to invite you for the HR discussion.
+
+**Schedule:**
+
+Date: 30 December 2026\
+Time: 11:00 AM IST\
+Mode: Virtual Interview\
+Duration: Approximately 30 minutes
+
+The discussion may cover:
+
+- Your career interests and expectations.
+- Preferred work locations.
+- Teamwork and leadership experiences.
+- Availability and joining requirements.
+- Compensation and employment-related queries.
+
+Please ensure that you have access to a quiet environment during the call.
+
+Kindly acknowledge this invitation to confirm your participation.
+
+Regards,\
+Amazon University Recruiting
+
+\\========================================
+
+From: placement.cell\@vit.ac.in\
+Subject: [Recruitment Update] Deloitte USI – Analyst Trainee Hiring
+
+Dear Students,
+
+Deloitte USI has opened registrations for its Analyst Trainee recruitment programme for the 2027 graduating batch.
+
+**Job Role:** Analyst Trainee\
+**Location:** Bengaluru, Hyderabad, Chennai\
+**CTC:** ₹4.5 LPA
+
+**Eligible Branches:** CSE, IT, ECE, EEE, AIML and Mechanical Engineering.
+
+**Academic Requirements:**
+
+- Minimum 60% in Class 10 and Class 12.
+- Minimum 6.5 CGPA in graduation.
+- No active backlogs.
+
+Candidates will be evaluated through an online assessment followed by technical and HR interviews.
+
+The registration deadline is 25 December 2026 at 11:00 PM.
+
+Students who have already registered are requested not to submit duplicate applications.
+
+Regards,\
+Placement Office\
+VIT Chennai
+
+\\========================================
+
+From: internships\@finedgeanalytics.com\
+Subject: Summer Internship 2027 – Machine Learning Intern
+
+Hi Students,
+
+FinEdge Analytics is inviting applications for its Summer 2027 internship programme.
+
+We are looking for students interested in machine learning, predictive analytics and applied AI.
+
+**Role:** Machine Learning Intern\
+**Duration:** 3 Months (May–July 2027)\
+**Location:** Bengaluru\
+**Stipend:** ₹25,000/month
+
+**Preferred Skills:**
+
+- Python programming.
+- NumPy, Pandas and Scikit-learn.
+- Basic knowledge of supervised learning.
+- Understanding of data preprocessing and model evaluation.
+
+Students pursuing B.Tech in CSE, AIML, Data Science or related disciplines may apply.
+
+Previous internship experience is not mandatory. Academic projects and practical exposure will be considered during screening.
+
+Submit your resume along with a brief description of one ML project by 31 December 2026.
+
+Regards,\
+People Operations\
+FinEdge Analytics
+
+\\========================================
+
+From: noreply\@assessment.hackerrank.com\
+Subject: Action Required: Coding Assessment – Microsoft Student Recruitment
+
+Dear Applicant,
+
+You have been invited to participate in the Microsoft Student Recruitment coding assessment.
+
+Assessment Information:
+
+- Test Duration: 90 minutes.
+- Total Questions: 3 coding problems.
+- Platform: HackerRank.
+- Available Languages: C, C++, Java, Python and JavaScript.
+- Assessment Deadline: 24 December 2026, 8:00 PM IST.
+
+Please note that the assessment must be completed in a single session once started.
+
+The assessment evaluates your algorithmic problem-solving skills, programming fundamentals and code efficiency.
+
+Your unique assessment link is available in the invitation attached to this email.
+
+If you experience technical difficulties, contact the recruitment support team before the deadline.
+
+Good luck!
+
+Microsoft University Recruiting
+
+\\========================================
+
+From: talent\@pixelcraftstudios.in\
+Subject: Application Received – UI/UX Design Intern
+
+Dear Applicant,
+
+Thank you for applying to PixelCraft Studios for the UI/UX Design Intern position.
+
+Your application has been successfully received.
+
+Our team will review your portfolio, resume and relevant experience. Shortlisted candidates will be contacted for a design assignment.
+
+**Position Details:**
+
+- Location: Remote.
+- Duration: 4 months.
+- Stipend: ₹12,000/month.
+- Expected Skills: Figma, wireframing, prototyping and design fundamentals.
+
+You can expect an update on your application status by 29 December 2026.
+
+Please do not submit multiple applications for the same position.
+
+Thank you for your interest in PixelCraft Studios.
+
+Regards,\
+Recruitment Operations Team
+
+\\========================================
+
+From: campus.hiring\@wipro.com\
+Subject: Wipro Elite Hiring – Technical Interview Schedule
+
+Dear Candidate,
+
+Your profile has been shortlisted for the next stage of Wipro's Elite recruitment process.
+
+We would like to invite you to attend a technical interview.
+
+**Interview Information:**
+
+Date: 23 December 2026\
+Reporting Time: 9:30 AM\
+Mode: Virtual\
+Platform: Webex
+
+The discussion will cover programming fundamentals, object-oriented concepts, DBMS, operating systems, computer networks and your academic projects.
+
+Please keep the following documents ready:
+
+1. Updated resume.
+2. College ID card.
+3. Academic mark sheets.
+
+Candidates are advised to test their internet connection and microphone before joining.
+
+The meeting link will be sent separately.
+
+Regards,\
+Wipro Early Careers Recruitment Team
+
+\\========================================
+
+From: recruitment\@orbitsolutions.ai\
+Subject: PPO Confirmation – Software Engineering Intern
+
+Hello,
+
+Congratulations!
+
+Following the successful completion of your internship at Orbit Solutions AI, we are delighted to offer you a Pre-Placement Offer for the position of Associate Software Engineer.
+
+Your internship mentor and technical evaluation panel have provided excellent feedback regarding your contribution to the backend development team.
+
+**Offer Details:**
+
+- Designation: Associate Software Engineer.
+- Annual CTC: ₹8.5 LPA.
+- Location: Gurugram.
+- Joining: August 2027.
+- Employment Type: Full-time.
+
+The detailed employment agreement will be shared separately.
+
+Please confirm your acceptance of the PPO by 5 January 2027.
+
+We appreciate your hard work and look forward to having you as a full-time member of our engineering team.
+
+Regards,\
+Human Resources\
+Orbit Solutions AI
+
+\\========================================
+
+From: careers\@quantumedge.in\
+Subject: Walk-in Campus Recruitment – Graduate Engineer Trainee | Chennai
+
+Dear Students,
+
+QuantumEdge Technologies is organizing an on-campus recruitment process for Graduate Engineer Trainee positions.
+
+**Drive Details:**
+
+Date: 26 December 2026\
+Reporting Time: 8:30 AM\
+Venue: Placement Auditorium, Block AB
+
+**Eligibility:**
+
+- B.Tech graduating in 2027.
+- Branches: CSE, IT, ECE, EEE.
+- Minimum CGPA: 7.5.
+- No active backlogs.
+
+**Compensation:** ₹5.2 LPA.
+
+Candidates should carry two copies of their updated resume and college ID.
+
+Selection will involve:
+
+- Written aptitude test.
+- Technical coding round.
+- Technical interview.
+- HR discussion.
+
+Registration on the placement portal is compulsory and will close on 24 December 2026.
+
+Regards,\
+Campus Recruitment Coordinator\
+QuantumEdge Technologies
+
+\\========================================
+
+From: university.recruiting\@oracle.com\
+Subject: Oracle Recruitment Process Update – Cloud Engineering Internship
+
+Dear Candidate,
+
+We would like to update you regarding your application for the Cloud Engineering Internship at Oracle.
+
+Your application has passed the initial resume screening stage.
+
+The next stage of the selection process will be a technical evaluation focusing on:
+
+- Computer networks and operating systems.
+- Linux fundamentals.
+- Python or Java programming.
+- Cloud computing concepts.
+- Basic SQL knowledge.
+
+**Upcoming Schedule:**
+
+Online Assessment: 27 December 2026\
+Technical Interview: 3 January 2027\
+Final Discussion: 6 January 2027
+
+The technical interview schedule is provisional and may be modified based on interviewer availability.
+
+The internship is based in Bengaluru for a period of six months, with a monthly stipend of ₹35,000.
+
+Further instructions will be communicated through your registered email.
+
+Regards,\
+Oracle University Recruiting Team
+
+\\========================================
+
+From: placement.notifications\@vit.ac.in\
+Subject: Important: Registration Deadline Extended – Accenture Hiring
+
+Dear Students,
+
+Please note that the registration deadline for Accenture's 2027 campus recruitment drive has been extended.
+
+**Revised Registration Deadline:** 28 December 2026, 6:00 PM.
+
+The recruitment is open for the following positions:
+
+- Associate Software Engineer – ₹4.5 LPA.
+- Advanced Associate Software Engineer – ₹6.5 LPA.
+
+Eligible branches include CSE, IT, AIML, ECE and other approved engineering disciplines.
+
+Candidates must meet the minimum academic requirements specified in the placement portal.
+
+Students who have not yet registered are encouraged to complete the process before the revised deadline.
+
+Please note that candidates who have already submitted their applications do not need to register again.
+
+Regards,\
+Placement Notifications Team\
+VIT Chennai
+
+\\========================================
+
+From: hr\@bluepeakdigital.com\
+Subject: Final Selection Update | Business Analyst Graduate Trainee
+
+Hi,
+
+We are pleased to announce that you have been selected for the Business Analyst Graduate Trainee position at BluePeak Digital.
+
+Your performance across the aptitude assessment, case study discussion and HR interview was satisfactory.
+
+**Employment Details:**
+
+Position: Business Analyst Graduate Trainee\
+CTC: ₹6 LPA\
+Location: Mumbai\
+Joining Date: July 2027\
+Training Period: 3 Months
+
+The formal offer letter will be shared after verification of your academic documents.
+
+Please upload the following documents through the candidate portal by 2 January 2027:
+
+- Updated resume.
+- Class 10 and 12 mark sheets.
+- All available semester mark sheets.
+- Government-issued identity proof.
+
+For any queries regarding the selection process, please reply to this email.
+
+Congratulations and welcome to BluePeak Digital!
+
+Regards,\
+Human Resources Department\
+BluePeak Digital
+
+\\========================================
+
+From: noreply\@careers.tcs.com\
+Subject: TCS NQT – Test Slot Confirmation and Important Instructions
+
+Dear Candidate,
+
+Your registration for the TCS National Qualifier Test (NQT) has been successfully completed.
+
+Your examination slot has been confirmed.
+
+**Examination Details:**
+
+Date: 4 January 2027\
+Reporting Time: 8:45 AM\
+Examination Start: 9:30 AM\
+Duration: As specified in your assessment dashboard\
+Mode: In-person assessment
+
+**Important Instructions:**
+
+- Carry a valid government-issued photo ID.
+- Reach the examination centre at least 30 minutes before the reporting time.
+- Ensure that your registered details match your identification documents.
+- Electronic devices are not permitted inside the examination hall.
+
+Your examination centre details and admit card are available through the candidate portal.
+
+For assistance, contact the TCS NQT support team.
+
+Regards,\
+TCS Recruitment Operations
+
+\\========================================
+
+From: campus.hiring\@bosch.com\
+Subject: Bosch Global Software Technologies | Graduate Engineer Recruitment – 2027 Batch
+
+Dear Students,
+
+Bosch Global Software Technologies is inviting applications for its Graduate Engineer recruitment programme for the 2027 graduating batch.
+
+The company is looking for engineering graduates interested in automotive software, embedded systems and intelligent mobility solutions.
+
+**Position:** Graduate Engineer Trainee\
+**Annual CTC:** ₹6.8 LPA\
+**Work Locations:** Bengaluru, Coimbatore and Pune
+
+**Eligibility:**
+
+- B.Tech in CSE, ECE, EEE or Mechanical Engineering.
+- Minimum 7.5 CGPA.
+- No active backlogs.
+- Graduation year: 2027.
+
+**Selection Process:**
+
+1. Resume-based shortlisting.
+2. Online technical and aptitude examination.
+3. Domain-specific technical discussion.
+4. Managerial interview.
+
+Students with knowledge of C/C++, embedded systems, MATLAB or Python will have an added advantage.
+
+Registration is open on the university portal. The application window closes on 28 December 2026.
+
+Regards,\
+University Relations Team\
+Bosch Global Software Technologies
+
+\\========================================
+
+From: university.talent\@jpmorgan.com\
+Subject: JPMorganChase Campus Hiring | Analyst – Technology Division
+
+Hello Students,
+
+JPMorganChase is expanding its technology team and invites applications from eligible engineering students graduating in 2027.
+
+We are looking for candidates interested in developing financial technology systems, distributed applications and large-scale backend infrastructure.
+
+**Position:** Software Engineer – Campus Analyst\
+**CTC:** ₹14 LPA (indicative)\
+**Location:** Mumbai\
+**Eligible Branches:** CSE, IT, ECE and AIML
+
+**Academic Requirements:**
+
+- Minimum 8.0 CGPA.
+- No active backlogs.
+- Consistent academic performance.
+- Strong programming fundamentals.
+
+Candidates should be comfortable with at least one programming language among Java, C++ and Python.
+
+The recruitment process consists of an online coding assessment, two technical discussions and a final business-focused interview.
+
+Interested students should submit their applications through the campus recruitment portal by 26 December 2026.
+
+Regards,\
+Early Careers Recruitment\
+JPMorganChase
+
+\\========================================
+
+From: careers.india\@mahindra.com\
+Subject: Mahindra R&D Campus Drive – Electric Vehicle Engineering | 2027
+
+Dear Placement Coordinator,
+
+Mahindra & Mahindra would like to invite applications from the 2027 graduating engineering batch for positions in our electric mobility and research division.
+
+**Open Positions:**
+
+- Graduate Engineer – Embedded Systems.
+- Graduate Engineer – Vehicle Software.
+- Graduate Engineer – Electronics and Controls.
+
+**Compensation:** ₹7.2 LPA\
+**Location:** Chennai / Pune\
+**Training Period:** 6 months
+
+**Eligible Disciplines:** ECE, EEE, Mechanical, CSE and Mechatronics.
+
+Applicants must have a minimum CGPA of 7.0 and should not have any active backlogs.
+
+The recruitment team will conduct a technical aptitude test followed by domain interviews and a final interaction with the engineering leadership team.
+
+Students interested in working on electric vehicle technology, automotive electronics and intelligent control systems are encouraged to apply.
+
+Kindly circulate this announcement among eligible students.
+
+Regards,\
+Campus Talent Acquisition\
+Mahindra & Mahindra Ltd.
+
+\\========================================
+
+From: india.campus\@capgemini.com\
+Subject: Capgemini Exceller Hiring – Application Invitation for Engineering Graduates
+
+Dear Students,
+
+Capgemini has opened applications for its Exceller graduate hiring programme.
+
+The opportunity is available for students graduating in 2027 from approved engineering disciplines.
+
+**Role:** Software Engineer\
+**Compensation:** ₹5.75 LPA\
+**Location:** Multiple locations across India
+
+Candidates should possess:
+
+- Minimum 6.0 CGPA.
+- No active backlogs.
+- Basic programming knowledge.
+- Good communication skills.
+
+The recruitment process includes a communication evaluation, aptitude assessment, coding test and technical interview.
+
+Please complete the application form available on the campus portal.
+
+Only one application per candidate is permitted.
+
+Regards,\
+Capgemini Campus Recruitment Team
+
+\\========================================
+
+From: research.internships\@nvidia.com\
+Subject: NVIDIA Research Internship Programme – AI Systems | Summer 2027
+
+Dear Applicant,
+
+NVIDIA's research team is accepting applications for its Summer 2027 internship programme.
+
+We are seeking students interested in GPU computing, deep learning systems and performance optimization.
+
+**Internship Position:** AI Systems Research Intern\
+**Duration:** 16 weeks\
+**Location:** Bengaluru\
+**Monthly Stipend:** ₹60,000
+
+**Preferred Background:**
+
+- Currently pursuing B.Tech/M.Tech in CSE, AIML or related disciplines.
+- Strong Python and C++ programming skills.
+- Familiarity with PyTorch or TensorFlow.
+- Understanding of neural networks and computer architecture.
+- Exposure to CUDA or parallel computing is desirable.
+
+Interns will work with research engineers on experiments involving model optimization and accelerated computing.
+
+Applicants should submit:
+
+1. Updated academic resume.
+2. GitHub profile or research portfolio.
+3. Short statement describing their technical interests.
+4. Academic transcript.
+
+Application deadline: 8 January 2027.
+
+Shortlisted applicants will be contacted for a research discussion.
+
+Regards,\
+University Recruiting\
+NVIDIA India
+
+\\========================================
+
+From: people\@cyberfortlabs.com\
+Subject: Looking for Security Research Interns – CyberFort Labs
+
+Hi,
+
+We are looking for curious students who enjoy understanding how systems break and how to secure them.
+
+CyberFort Labs is opening applications for its six-month Security Research Internship.
+
+**Location:** Hyderabad (Hybrid)\
+**Stipend:** ₹22,000/month\
+**Duration:** February–July 2027
+
+What we expect:
+
+- Basic understanding of computer networks.
+- Familiarity with Linux.
+- Knowledge of Python or Bash scripting.
+- Interest in vulnerability analysis and web security.
+- Willingness to learn security testing methodologies.
+
+A previous cybersecurity internship is not necessary.
+
+The selection process involves a basic security problem-solving exercise and a discussion with our engineering team.
+
+Send your resume and a brief introduction to people\@cyberfortlabs.com by 2 January 2027.
+
+Regards,\
+Talent Team\
+CyberFort Labs
+
+\\========================================
+
+From: earlycareers\@hsbc.com\
+Subject: Summer Analyst Internship – Global Banking and Markets
+
+Dear Students,
+
+HSBC is inviting applications for its Summer Analyst Internship within the Global Banking and Markets division.
+
+The programme provides students with exposure to financial technology, quantitative analysis and banking operations.
+
+**Programme Details:**
+
+- Duration: 10 weeks.
+- Location: Mumbai.
+- Monthly Stipend: ₹40,000.
+- Graduation Year: 2027 or 2028, as applicable to the programme.
+
+**Eligibility:**
+
+- Students pursuing B.Tech, B.E., B.Com, BBA or related degrees.
+- Minimum 7.0 CGPA or equivalent academic performance.
+- Strong analytical and numerical reasoning abilities.
+- Interest in financial markets and technology.
+
+Prior knowledge of finance is beneficial but not mandatory.
+
+Candidates will undergo resume screening, an online numerical reasoning test and two interview discussions.
+
+Applications must be submitted through the HSBC careers website by 5 January 2027.
+
+Regards,\
+Global Early Careers Team\
+HSBC
+
+\\========================================
+
+From: campus.talent\@continental.com\
+Subject: Internship Opening: Embedded Software Validation Intern
+
+Hello,
+
+Continental Automotive is looking for engineering students to join its embedded software validation team.
+
+**Position:** Embedded Software Validation Intern\
+**Location:** Bengaluru\
+**Duration:** 5 months\
+**Stipend:** ₹20,000 per month
+
+The intern will assist in:
+
+- Testing embedded software modules.
+- Preparing test cases.
+- Analysing debugging logs.
+- Working with microcontrollers.
+- Documenting test results.
+
+**Required Knowledge:** C programming, basic electronics, microcontroller fundamentals and logical reasoning.
+
+Eligible students should be from ECE, EEE, E&I or CSE with a minimum CGPA of 7.0.
+
+Please send your resume to campus.talent\@continental.com. Mention "Embedded Internship 2027" in the email subject.
+
+Last date to apply: 30 December 2026.
+
+Regards,\
+Campus Talent Acquisition\
+Continental Automotive
+
+\\========================================
+
+From: assessments\@siemens.com\
+Subject: Siemens Graduate Engineering Programme – Assessment Link Activated
+
+Dear Candidate,
+
+Your application for the Graduate Engineering Programme has progressed to the assessment stage.
+
+Your technical evaluation is now available.
+
+**Assessment Information:**
+
+Assessment Window: 22 December 2026 – 24 December 2026\
+Duration: 75 minutes\
+Sections:
+
+- Logical reasoning.
+- Engineering fundamentals.
+- Programming concepts.
+- Technical problem-solving.
+
+You may access the assessment only once. Ensure that your system meets the browser requirements before starting.
+
+The assessment will automatically close after the deadline.
+
+Candidates who meet the required evaluation threshold will receive further instructions.
+
+Siemens Talent Acquisition\
+Automated Candidate Notification
+
+\\========================================
+
+From: noreply\@flipkartcareers.com\
+Subject: Your Flipkart Application – Complete the Next Step
+
+Hi Candidate,
+
+Thanks for applying to Flipkart's Graduate Engineer programme.
+
+We'd like you to complete a short online evaluation before proceeding further.
+
+The evaluation includes two coding problems and one problem-solving section.
+
+**Your test window closes on 27 December 2026 at 6:00 PM IST.**
+
+Please reserve approximately 100 minutes to complete the assessment.
+
+You can use any one of the supported languages listed on the assessment page.
+
+Important: Do not share your individual assessment link with anyone else.
+
+All the best,\
+Flipkart University Hiring
+
+\\========================================
+
+From: recruitment.assessment\@razorpay.com\
+Subject: Razorpay Engineering Hiring | Technical Screening Test – Action Required
+
+Dear Applicant,
+
+You have been shortlisted for the initial screening assessment for the Software Development Engineer recruitment process at Razorpay.
+
+The assessment is designed to evaluate your programming and practical engineering skills.
+
+**Test Structure:**
+
+Part A – Data Structures and Algorithms\
+Part B – Backend development fundamentals\
+Part C – Database and API concepts
+
+**Assessment Schedule:**
+
+Date: 29 December 2026\
+Available From: 10:00 AM IST\
+Submission Deadline: 11:59 PM IST\
+Duration: 120 minutes after starting.
+
+Please note that the backend section may involve designing a basic REST API and analysing a database query.
+
+Ensure that you use the same email address with which you submitted your application.
+
+Regards,\
+Engineering Recruitment Operations\
+Razorpay
+
+\\========================================
+
+From: no-reply\@playversegames.com\
+Subject: PlayVerse Studios – Game Developer Screening Challenge
+
+Hey there!
+
+Your application for the Junior Game Programmer position has been received.
+
+We'd like you to complete our first technical challenge.
+
+**Challenge:** Build a small 2D game mechanic using the provided starter project.
+
+**Submission Deadline:** 31 December 2026, 11:59 PM IST.
+
+The challenge evaluates:
+
+- Programming logic.
+- Basic game physics.
+- Code organization.
+- Understanding of event-driven systems.
+
+You may use C# with Unity. Submit your project repository along with a short screen recording demonstrating the final result.
+
+Please do not use pre-built complete game templates.
+
+Successful submissions will be reviewed by our game development team.
+
+Cheers,\
+PlayVerse Hiring Team
+
+\\========================================
+
+From: engineering.recruitment\@qualcomm.com\
+Subject: Qualcomm – Technical Interview Confirmation | Embedded Systems
+
+Dear Candidate,
+
+Following your successful completion of the preliminary evaluation, Qualcomm would like to invite you to a technical interview for the Embedded Software Engineering position.
+
+**Interview Schedule:**
+
+Date: 4 January 2027\
+Time: 10:30 AM IST\
+Duration: 60 minutes\
+Mode: Online
+
+The discussion will focus on embedded C, pointers, memory management, microprocessor architecture and basic operating system concepts.
+
+You may also be asked to explain your academic hardware projects.
+
+Please reply to this email confirming your availability by 1 January 2027.
+
+Once confirmed, the video conference details will be shared.
+
+Regards,\
+Engineering Talent Acquisition\
+Qualcomm India
+
+\\========================================
+
+From: recruiter\@paloaltonetworks.com\
+Subject: Next Round: Security Engineering Technical Discussion
+
+Hello,
+
+We reviewed your assessment results and would like to move forward with your application for the Security Engineering Graduate position.
+
+Your next discussion is scheduled as follows:
+
+**Date:** 5 January 2027\
+**Time:** 3:00 PM IST\
+**Duration:** 45 minutes\
+**Interviewer:** Application Security Engineering Team
+
+The interview will explore your understanding of:
+
+- Authentication and authorization.
+- Common web application vulnerabilities.
+- Network security fundamentals.
+- Operating system security.
+- Basic scripting and debugging.
+
+Please be prepared to discuss one technical project you have worked on.
+
+Kindly confirm your attendance by replying to this message.
+
+Best regards,\
+University Recruiting\
+Palo Alto Networks
+
+\\========================================
+
+From: hiring\@finfluxtechnologies.com\
+Subject: Can we schedule your next technical discussion?
+
+Hi,
+
+We enjoyed reviewing your coding exercise for the Backend Engineer Graduate position.
+
+The engineering team would like to have a deeper discussion about your implementation.
+
+Would 6 January 2027 at 11:30 AM IST work for you?
+
+The discussion will last approximately 50 minutes and will be conducted over Google Meet.
+
+We will mainly discuss your API design choices, database schema, error handling and how you approached the coding challenge.
+
+Please reply with your availability. If the suggested time doesn't work, we can arrange another slot.
+
+Thanks,\
+Neha Kapoor\
+Technical Recruiter\
+FinFlux Technologies
+
+\\========================================
+
+From: campus.hr\@larsentoubro.com\
+Subject: Final HR Interaction – L&T Graduate Engineer Programme
+
+Dear Candidate,
+
+Congratulations on successfully completing the technical evaluation for the Graduate Engineer position.
+
+You are invited to participate in the final HR interaction.
+
+**Schedule:**\
+Date: 7 January 2027\
+Time: 12:00 PM\
+Mode: Microsoft Teams
+
+Please be prepared to discuss your preferred work location, willingness to relocate, academic history and joining availability.
+
+You are also requested to upload the following documents before the discussion:
+
+- Updated resume.
+- Consolidated academic transcript.
+- Class 10 and 12 certificates.
+- Government-issued photo identification.
+
+Please acknowledge this invitation by 3 January 2027.
+
+Regards,\
+Human Resources\
+Larsen & Toubro
+
+\\========================================
+
+From: recruitment.india\@ey.com\
+Subject: EY Campus Recruitment – Final Conversation with HR
+
+Hello,
+
+We are pleased to inform you that you have cleared the assessment and technical evaluation for the Technology Consulting Associate position.
+
+The final HR conversation has been arranged for 8 January 2027 at 2:00 PM IST.
+
+This interaction will cover your motivation for consulting, communication skills, preferred location and general employment expectations.
+
+The estimated annual compensation for the position is ₹7.5 LPA.
+
+Please join the meeting using the link in your candidate dashboard.
+
+Kindly confirm your participation by tomorrow evening.
+
+Regards,\
+EY Talent Acquisition Team
+
+\\========================================
+
+From: university.relations\@salesforce.com\
+Subject: Discover Salesforce Engineering – Virtual University Session
+
+Dear Students,
+
+Salesforce invites you to attend an interactive virtual session introducing its engineering ecosystem and product development practices.
+
+**Session:** Engineering at Salesforce\
+**Date:** 23 December 2026\
+**Time:** 5:00 PM – 6:00 PM IST\
+**Platform:** Zoom
+
+Topics include:
+
+- Building scalable cloud applications.
+- Multi-tenant architecture.
+- AI integration in enterprise software.
+- Engineering culture and collaboration.
+
+The session will conclude with a Q&A with members of the engineering organization.
+
+Students from all engineering branches are welcome.
+
+Register through the university events portal by 22 December.
+
+Regards,\
+University Relations Team\
+Salesforce India
+
+\\========================================
+
+From: campus.connect\@tatamotors.com\
+Subject: Tata Motors – Industry Interaction on Future Mobility Technologies
+
+Dear Students,
+
+Tata Motors is organizing an industry interaction session on the changing landscape of the automotive industry.
+
+The session will explore electric mobility, autonomous vehicle systems, connected cars and sustainable manufacturing.
+
+**Event Details:**
+
+Date: 30 December 2026\
+Time: 11:00 AM – 12:30 PM\
+Venue: AB1 Auditorium
+
+Speakers from the company's engineering and innovation divisions will share insights into ongoing developments in the automotive sector.
+
+Students interested in automobiles, electronics, AI and mechanical engineering are encouraged to attend.
+
+Please register through the university event management portal. Participation is free.
+
+Regards,\
+Corporate University Relations\
+Tata Motors
+
+\\========================================
+
+From: student.hiring\@accenture.com\
+Subject: Update on Your Application – Accenture Technology Graduate Programme
+
+Dear Candidate,
+
+We are happy to inform you that your profile has been shortlisted following the initial resume evaluation.
+
+Your application will now proceed to the communication assessment stage.
+
+You will receive a separate email containing the assessment instructions within two working days.
+
+Please ensure that your registered contact number and email address remain active.
+
+Thank you for your interest in Accenture.
+
+Regards,\
+Early Careers Recruitment\
+Accenture India
+
+\\========================================
+
+From: graduate.recruitment\@toyotabharat.com\
+Subject: Selection Update: Manufacturing Systems Graduate Programme
+
+Dear Applicant,
+
+We are pleased to inform you that you have successfully cleared the first two stages of the Toyota Graduate Recruitment Programme.
+
+Your performance in the engineering aptitude test and technical evaluation has been reviewed positively.
+
+You have been shortlisted for the next stage, which will be a group discussion followed by a panel interaction.
+
+**Reporting Details:**
+
+Date: 9 January 2027\
+Time: 9:00 AM\
+Venue: Toyota Technical Centre, Bengaluru
+
+Please carry your university identification card and one printed copy of your resume.
+
+Candidates travelling from outside Bengaluru may contact the recruitment coordinator regarding reporting arrangements.
+
+Regards,\
+Graduate Recruitment Team\
+Toyota Kirloskar Motor
+
+\\========================================
+
+From: talent\@zscaler.com\
+Subject: Good News! You've Advanced to the Next Stage
+
+Hi,
+
+We have reviewed your application and online assessment for the Associate Security Engineer role.
+
+Your performance has met our shortlisting criteria.
+
+The next step is a technical panel discussion with members of our cloud security team.
+
+Our scheduling team will contact you shortly with available slots.
+
+No additional action is required from your end at this stage.
+
+Congratulations on progressing through the process!
+
+Regards,\
+Talent Acquisition\
+Zscaler
+
+\\========================================
+
+From: offers.india\@siemens.com\
+Subject: Employment Offer – Graduate Trainee Engineer | Siemens India
+
+Dear Candidate,
+
+We are delighted to offer you the position of Graduate Trainee Engineer at Siemens Limited.
+
+Your performance throughout the recruitment process demonstrated the technical aptitude and problem-solving ability we seek in our engineering team.
+
+**Offer Details:**
+
+Designation: Graduate Trainee Engineer\
+Annual CTC: ₹7.8 LPA\
+Location: Bengaluru, India\
+Joining Date: 2 August 2027\
+Initial Training: 12 weeks
+
+Please review the attached employment agreement carefully.
+
+To proceed with onboarding, complete the following actions:
+
+1. Review and digitally acknowledge the offer.
+2. Upload the required academic certificates.
+3. Submit your identity and address verification documents.
+4. Complete the candidate information form.
+
+The offer acceptance deadline is 10 January 2027.
+
+We look forward to welcoming you to Siemens.
+
+Sincerely,\
+Human Resources\
+Siemens Limited
+
+\\========================================
+
+From: hr\@autonexmobility.com\
+Subject: Pre-Placement Offer Confirmed – Autonomous Systems Division
+
+Hello,
+
+We are excited to offer you a Pre-Placement Offer following your successful six-month internship with AutoNex Mobility.
+
+Your work on sensor integration and vehicle data processing received positive feedback from the project mentors.
+
+**PPO Summary:**
+
+Role: Associate Embedded Systems Engineer\
+Annual CTC: ₹9.2 LPA\
+Location: Pune\
+Joining: September 2027
+
+The formal offer documentation will be shared after internal approval.
+
+Please reply to this email with your acceptance or decision by 12 January 2027.
+
+Congratulations on completing your internship successfully!
+
+Regards,\
+People and Culture Team\
+AutoNex Mobility
+
+\\========================================
+
+From: campus.recruitment\@netflix.com\
+Subject: Final Reminder: Application Window Closing – Software Engineering Graduate
+
+Hello,
+
+This is a reminder that applications for the Software Engineering Graduate position will close on 29 December 2026.
+
+We will not be accepting submissions after 11:59 PM IST.
+
+Applicants who have already completed the application do not need to take further action.
+
+Please ensure that your resume and academic details are uploaded before submitting the application.
+
+Regards,\
+Netflix University Recruiting
+
+\\========================================
+
+From: university.hiring\@dell.com\
+Subject: Pending Action: Complete Your Dell Technologies Candidate Profile
+
+Dear Student,
+
+Our records indicate that your application for the Dell Technologies Graduate Engineering Programme has been started but not submitted.
+
+To be considered, please complete the candidate profile, upload your latest resume and verify your academic information.
+
+**Final Submission Deadline:** 3 January 2027, 5:00 PM IST.
+
+Incomplete applications will not be forwarded for evaluation.
+
+If you have already submitted your profile, kindly disregard this automated reminder.
+
+Regards,\
+University Hiring Operations\
+Dell Technologies
+
+\\========================================
+
+From: assessments\@hcltech.com\
+Subject: Important Update: HCLTech Assessment Rescheduled
+
+Dear Candidate,
+
+Please note that the online assessment for the HCLTech Graduate Engineer recruitment process has been rescheduled due to unexpected technical maintenance on the assessment platform.
+
+The revised schedule is provided below.
+
+**Previous Date:** 27 December 2026\
+**Revised Date:** 30 December 2026\
+**New Start Time:** 11:00 AM IST
+
+The assessment duration and syllabus remain unchanged.
+
+Candidates who have already received their assessment links may continue using the same links unless a separate notification is issued.
+
+We regret the inconvenience and appreciate your understanding.
+
+Regards,\
+Recruitment Operations\
+HCLTech
+
+\\========================================
+
+From: talent.operations\@vertexconsulting.in\
+Subject: Notice: Graduate Hiring Process Temporarily Suspended
+
+Dear Applicants,
+
+We regret to inform you that the ongoing Graduate Consultant recruitment process at Vertex Consulting has been temporarily suspended due to an internal restructuring of the business unit.
+
+Consequently:
+
+- Upcoming interview schedules have been put on hold.
+- No additional assessment invitations will be issued at present.
+- Previously submitted applications will remain in our records.
+
+Candidates who have already completed interviews will receive an individual update once the hiring plan has been finalized.
+
+We currently do not have a confirmed date for resuming recruitment.
+
+We sincerely apologize for the uncertainty and thank you for your patience.
+
+Regards,\
+Talent Operations Team\
+Vertex Consulting
+
+\\========================================
+
+From: engineering.jobs\@analog.com\
+Subject: Revised Job Description – Graduate Applications Engineer
+
+Dear Students,
+
+Please note an update to the Graduate Applications Engineer position previously shared with your university.
+
+The hiring team has revised the eligibility requirements and responsibilities.
+
+**Updated Position:** Graduate Applications Engineer\
+**Annual Compensation:** ₹8.1 LPA\
+**Location:** Bengaluru
+
+**Revised Eligible Branches:**
+
+- Electronics and Communication Engineering.
+- Electrical and Electronics Engineering.
+- Instrumentation and Control Engineering.
+- Computer Science and Engineering.
+
+**Minimum Requirements:**
+
+- CGPA of 7.5 or above.
+- No active backlogs.
+- Basic knowledge of semiconductor devices and digital electronics.
+- Familiarity with C programming.
+
+**Role Responsibilities:**
+
+- Support semiconductor product evaluation.
+- Assist customers with technical queries.
+- Analyse circuit-level performance.
+- Prepare application notes and technical documentation.
+
+The revised eligibility list supersedes the earlier announcement.
+
+Regards,\
+University Recruitment Team\
+Analog Devices
+
+\\========================================
+
+From: careers\@meridianfinserv.com\
+Subject: Correction to Earlier Hiring Notice – Associate Quantitative Analyst
+
+Dear Applicants,
+
+We are writing to clarify certain details in the previously circulated job description for the Associate Quantitative Analyst position.
+
+Please note the following corrections:
+
+**Eligible Degrees:** B.Tech CSE, AIML, Mathematics, Statistics and M.Tech Computational Science.
+
+**Minimum CGPA:** 8.0 (previously communicated as 7.0).
+
+**Compensation:** ₹10.5 LPA fixed, with a performance-linked component.
+
+**Work Location:** Mumbai (on-site).
+
+**Additional Skills Expected:**
+
+- Python programming.
+- Probability and statistical modelling.
+- Linear algebra.
+- Basic financial mathematics.
+
+The selection process remains unchanged and will consist of a quantitative assessment followed by technical and managerial discussions.
+
+Students who no longer meet the revised criteria may withdraw their applications through the candidate portal.
+
+We apologize for the earlier discrepancy.
+
+Regards,\
+Recruitment and Workforce Planning\
+Meridian Financial Services

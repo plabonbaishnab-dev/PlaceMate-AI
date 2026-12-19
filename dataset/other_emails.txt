@@ -1,0 +1,1420 @@
+From: academics\@vit.ac.in\
+Subject: End Semester Examination Timetable – January 2027
+
+Dear Students,
+
+The End Semester Examination timetable for the Winter Semester 2026–27 has been released.
+
+Students are requested to download the timetable from the VTOP portal and verify their examination dates, timings and venue details.
+
+**Important Dates:**
+
+- 5 January 2027 – Database Management Systems
+- 8 January 2027 – Operating Systems
+- 11 January 2027 – Theory of Computation
+- 14 January 2027 – Computer Networks
+- 17 January 2027 – Machine Learning
+
+**Examination Instructions:**
+
+- Students must carry their university ID cards.
+- Report to the examination hall 30 minutes before the scheduled time.
+- Electronic devices are strictly prohibited.
+- Hall tickets must be downloaded before the examination.
+
+For any discrepancies in the timetable, contact your respective faculty coordinator before 23 December 2026.
+
+Regards,\
+Office of the Controller of Examinations\
+VIT Chennai
+
+\\========================================
+
+From: prof.ananya\@vit.ac.in\
+Subject: Reminder: DBMS Assignment 3 Submission
+
+Hi Everyone,
+
+Just a reminder that Assignment 3 for Database Management Systems is due tomorrow.
+
+**Submission Deadline:** 21 December 2026, 11:59 PM.
+
+Please upload your PDF submission through the course Moodle page.
+
+Make sure that:
+
+- All SQL queries are properly formatted.
+- Screenshots of the output are included.
+- Your registration number and name are mentioned on the first page.
+
+Late submissions will attract a deduction of marks as discussed in class.
+
+If you have any doubts, feel free to contact me during office hours.
+
+Regards,\
+Dr. Ananya Sharma\
+School of Computer Science
+
+\\========================================
+
+From: library\@vit.ac.in\
+Subject: Overdue Book Notification – Please Return
+
+Dear Student,
+
+This is an automated reminder that the following library book has exceeded its permitted borrowing period.
+
+**Book Title:** Introduction to Algorithms, 4th Edition\
+**Issue Date:** 20 November 2026\
+**Due Date:** 15 December 2026\
+**Current Status:** Overdue
+
+You are requested to return the book to the Central Library circulation counter at the earliest.
+
+A late fine of ₹5 per day will be applicable according to library regulations.
+
+Library operating hours:
+
+Monday–Saturday: 8:00 AM – 10:00 PM\
+Sunday: 9:00 AM – 5:00 PM
+
+You may renew eligible books through the library portal, subject to availability.
+
+Regards,\
+Central Library\
+VIT Chennai
+
+\\========================================
+
+From: events\@vit.ac.in\
+Subject: Riviera 2027 – Registrations Are Now Open!
+
+Hey VITians!
+
+The wait is finally over! Riviera 2027 is coming, and we are making this edition bigger than ever.
+
+Get ready for four days filled with music, dance, competitions, gaming, food stalls and unforgettable memories.
+
+**Event Details:**
+
+Dates: 19–22 February 2027\
+Venue: VIT Chennai Campus\
+Theme: Beyond Boundaries
+
+What's waiting for you?
+
+- Battle of Bands.
+- Dance Showdown.
+- Photography competitions.
+- Fashion shows.
+- Gaming tournaments.
+- Celebrity performances.
+- Food and merchandise stalls.
+
+Registration for individual competitions is now open through the Riviera website.
+
+Early-bird registration closes on 15 January 2027.
+
+Grab your friends, form your teams and get ready for the biggest cultural celebration of the year!
+
+Cheers,\
+Riviera Organizing Committee
+
+\\========================================
+
+From: hostel.office\@vit.ac.in\
+Subject: Notice: Hostel Water Supply Maintenance
+
+Dear Residents,
+
+This is to inform all hostel residents that scheduled maintenance work will be carried out on the main water supply pipeline.
+
+**Maintenance Date:** 22 December 2026\
+**Time:** 9:00 AM – 2:00 PM\
+**Affected Areas:** Men's Hostel Blocks A, B and C.
+
+Water supply may remain temporarily unavailable during the maintenance period.
+
+Students are advised to store sufficient water in advance and avoid unnecessary usage during the maintenance window.
+
+We regret the inconvenience caused.
+
+Regards,\
+Hostel Administration\
+VIT Chennai
+
+\\========================================
+
+From: cn.faculty\@vit.ac.in\
+Subject: Computer Networks – Guest Lecture on Cybersecurity
+
+Dear Students,
+
+The School of Computer Science is organizing a guest lecture on the topic "Modern Cybersecurity Challenges and Network Defence."
+
+The session will be delivered by Mr. Rahul Mehta, Senior Security Architect at SecureNet Labs.
+
+**Session Details:**
+
+Date: 24 December 2026\
+Time: 2:00 PM – 3:30 PM\
+Venue: AB1 Auditorium\
+Mode: Offline
+
+Topics covered:
+
+- Common network vulnerabilities.
+- Practical approaches to intrusion detection.
+- Network traffic analysis.
+- Security challenges in cloud infrastructure.
+
+Students interested in cybersecurity and networking are encouraged to attend.
+
+Registration is free, but prior registration through the university event portal is required. The last date to register is 23 December 2026.
+
+Regards,\
+Department of Computer Science\
+VIT Chennai
+
+\\========================================
+
+From: attendance\@vit.ac.in\
+Subject: Attendance Shortage Alert – Fall Semester 2026
+
+Dear Student,
+
+According to our academic records, your attendance in the following course is below the minimum required percentage.
+
+**Course:** Theory of Computation\
+**Course Code:** CSE3004\
+**Faculty:** Dr. R. Kumar\
+**Attendance:** 72.5%
+
+As per university regulations, students must maintain a minimum attendance of 75% to be eligible for the End Semester Examination.
+
+You are advised to monitor your attendance through VTOP and contact your course faculty if you believe there is an error in the recorded data.
+
+Please note that this is an automated notification.
+
+Regards,\
+Academic Administration\
+VIT Chennai
+
+\\========================================
+
+From: roboticsclub\@vit.ac.in\
+Subject: Workshop Registration – Building Your First Arduino Robot
+
+Hello Everyone!
+
+Ever wanted to build a robot from scratch? Here's your chance.
+
+The Robotics Club is organizing a beginner-friendly hands-on workshop where participants will learn how to assemble and program a basic obstacle-avoiding robot.
+
+**Workshop Schedule:**
+
+Date: 27 December 2026\
+Time: 10:00 AM – 4:00 PM\
+Venue: Makerspace Lab, AB3\
+Registration Fee: ₹150
+
+What you'll learn:
+
+- Arduino fundamentals.
+- Motor driver connections.
+- Ultrasonic sensor integration.
+- Basic obstacle detection.
+- Writing simple embedded C programs.
+
+All components will be provided during the session.
+
+No prior robotics experience is required.
+
+Only 40 seats are available. Complete your registration before 25 December 2026.
+
+See you there!
+
+Robotics Club\
+VIT Chennai
+
+\\========================================
+
+From: hod.cse\@vit.ac.in\
+Subject: Important Academic Notice – Winter Semester Course Registration
+
+Dear Students,
+
+The course registration window for the upcoming Winter Semester will open shortly.
+
+Students are requested to complete their course registration through VTOP within the prescribed period.
+
+**Registration Schedule:**
+
+Opening Date: 28 December 2026\
+Closing Date: 3 January 2027
+
+Before proceeding, students should:
+
+1. Review their curriculum and course requirements.
+2. Consult their faculty advisor if necessary.
+3. Verify course credits and prerequisites.
+4. Check available class slots.
+
+Please ensure that there are no timetable clashes while selecting courses.
+
+Requests for changes after the registration deadline will be considered only under exceptional circumstances.
+
+Regards,\
+Head of Department\
+School of Computer Science\
+VIT Chennai
+
+\\========================================
+
+From: newsletter\@techinsightsweekly.com\
+Subject: TechInsights Weekly | December Edition – AI, Robotics and Beyond
+
+Hi Tech Enthusiast,
+
+Welcome to this week's edition of TechInsights Weekly!
+
+Here's what's happening in the technology world:
+
+**1. Artificial Intelligence**
+
+Researchers are exploring smaller language models that can run efficiently on consumer devices without requiring large cloud infrastructures.
+
+**2. Cybersecurity**
+
+The rise of AI-generated phishing messages is creating new challenges for organizations and individuals.
+
+**3. Robotics**
+
+Humanoid robots are increasingly being tested in warehouse automation and industrial environments.
+
+**4. Developer Corner**
+
+This week, we recommend exploring:
+
+- Git and GitHub workflows.
+- FastAPI for Python backend development.
+- Docker fundamentals.
+- PostgreSQL database optimization.
+
+**Recommended Reading:** Understanding Retrieval-Augmented Generation (RAG).
+
+Stay curious and keep building!
+
+TechInsights Editorial Team
+
+To unsubscribe from this newsletter, update your preferences on our website.
+
+\\========================================
+
+From: examcell\@vit.ac.in\
+Subject: Practical Examination Schedule – Database Management Systems Lab
+
+Dear Students,
+
+The practical examination for Database Management Systems Lab will be conducted according to the following schedule.
+
+**Date:** 30 December 2026\
+**Batch:** B.Tech CSE (AIML), Slot B2\
+**Venue:** AB2 – Computer Lab 304
+
+**Examination Components:**
+
+- SQL query execution.
+- Joins and nested queries.
+- Views and stored procedures.
+- Database normalization.
+- Viva voce.
+
+Students must bring their university ID cards and report 15 minutes before their allotted slot.
+
+The practical examination will carry 50 marks.
+
+Please note that the examination schedule is final unless otherwise notified by the department.
+
+Regards,\
+Laboratory Examination Coordinator
+
+\\========================================
+
+From: placement-free.studentlife\@vit.ac.in\
+Subject: Student Photography Club – Weekend Photo Walk
+
+Hey everyone,
+
+The Photography Club is organizing a weekend photo walk around the university campus.
+
+Whether you're using a DSLR, mirrorless camera or just your phone, everyone is welcome!
+
+**Details:**
+
+Date: Sunday, 27 December 2026\
+Time: 6:30 AM – 8:30 AM\
+Meeting Point: Main Academic Block Entrance
+
+Theme for this walk: "Campus Through Your Lens"
+
+We will explore different campus locations and experiment with:
+
+- Natural lighting.
+- Portrait photography.
+- Architectural photography.
+- Composition and framing.
+
+Participants can submit their best photographs for our monthly club showcase.
+
+There is no participation fee.
+
+Hope to see you there!
+
+Photography Club\
+VIT Chennai
+
+\\========================================
+
+From: accounts\@vit.ac.in\
+Subject: Reminder: Semester Fee Payment Deadline – January 2027
+
+Dear Student,
+
+This is a reminder that the deadline for payment of the upcoming semester fee is approaching.
+
+**Payment Details:**
+
+Semester: Winter Semester 2026–27\
+Payment Deadline: 2 January 2027\
+Payment Mode: Online through VTOP
+
+Students are requested to clear their outstanding dues before the deadline to avoid late payment penalties.
+
+The fee receipt will be generated automatically after successful payment.
+
+For payment-related queries, please contact the Accounts Office during working hours.
+
+Regards,\
+Finance and Accounts Department\
+VIT Chennai
+
+\\========================================
+
+From: personalmail\@gmail.com\
+Subject: Bro, are we meeting during the holidays?
+
+Hey!
+
+Finally, semester break is almost here.
+
+I was thinking we could plan something after the exams. Maybe a movie or a short trip somewhere nearby?
+
+Also, don't forget to send me those ML notes from yesterday's class. I missed the last two lectures because I was feeling sick.
+
+Let me know when you're free. We should probably plan before everyone leaves for home.
+
+And yeah, did you finish that DBMS assignment? I haven't even started the normalization questions lol.
+
+Talk soon,\
+Arjun
+
+\\========================================
+
+From: sports\@vit.ac.in\
+Subject: Inter-College Cricket Tournament – Team Registration
+
+Dear Students,
+
+The Department of Physical Education is inviting registrations for the upcoming Inter-College Cricket Tournament.
+
+**Tournament Details:**
+
+Dates: 8–12 January 2027\
+Venue: University Sports Ground\
+Format: T20\
+Team Size: 15 players
+
+Interested students may register individually or through their respective department sports coordinators.
+
+**Registration Deadline:** 28 December 2026.
+
+Selection trials will be conducted on 3 January 2027 at 7:00 AM.
+
+Participants are requested to bring their university ID cards and appropriate sports equipment.
+
+For further information, contact the Sports Office.
+
+Regards,\
+Department of Physical Education
+
+\\========================================
+
+From: admin\@vit.ac.in\
+Subject: Campus Network Maintenance – Temporary Internet Disruption
+
+Dear Students and Faculty,
+
+The university IT Services team will be performing scheduled maintenance on the campus network infrastructure.
+
+**Maintenance Window:**
+
+Date: 23 December 2026\
+Time: 1:00 AM – 5:00 AM
+
+During this period, internet connectivity may be temporarily unavailable in academic blocks, hostels and administrative buildings.
+
+Services affected may include:
+
+- Campus Wi-Fi.
+- VTOP access.
+- University email services.
+- Internal file servers.
+
+Students are advised to save their ongoing work and avoid scheduling online submissions during the maintenance window.
+
+We apologize for any inconvenience.
+
+Regards,\
+IT Services Department\
+VIT Chennai
+
+\\========================================
+
+From: math.faculty\@vit.ac.in\
+Subject: Linear Algebra – Additional Tutorial Session
+
+Dear Students,
+
+An additional tutorial session for Linear Algebra will be conducted to help students prepare for the upcoming semester examinations.
+
+**Session Details:**
+
+Date: 26 December 2026\
+Time: 3:00 PM – 4:30 PM\
+Room: AB1 – 205
+
+Topics to be discussed:
+
+- Linear transformations.
+- Basis and dimension.
+- Rank-nullity theorem.
+- Change of basis.
+- Eigenvalues and eigenvectors.
+
+Students are encouraged to bring their doubts and previously assigned problem sheets.
+
+Attendance is optional.
+
+Regards,\
+Prof. S. Mukherjee\
+School of Advanced Sciences
+
+\\========================================
+
+From: promotions\@bookwormindia.com\
+Subject: Year-End Reading Sale – Up to 40% Off on Books!
+
+Hello Reader,
+
+End the year with a new collection of books!
+
+Bookworm India's Year-End Reading Festival is now live.
+
+Enjoy exciting discounts across multiple categories:
+
+- Computer Science and Programming.
+- Fiction and Mystery.
+- Self-Improvement.
+- Mathematics and Science.
+- Competitive Examination Preparation.
+
+**Special Offers:**
+
+- Up to 40% off selected titles.
+- Additional 10% discount on orders above ₹999.
+- Free delivery on orders above ₹499.
+
+The offer is valid until 31 December 2026.
+
+Explore our latest collections and discover your next favourite book.
+
+Happy Reading!\
+Team Bookworm India
+
+\\========================================
+
+From: hostel.warden\@vit.ac.in\
+Subject: Hostel Notice – Winter Vacation Departure and Room Inspection
+
+Dear Residents,
+
+All hostel residents are requested to follow the prescribed departure procedures before leaving for the winter vacation.
+
+**Important Instructions:**
+
+1. Students leaving campus must submit their departure details through the hostel portal.
+2. Room keys should be deposited at the respective hostel reception if required.
+3. Electrical appliances must be switched off before leaving.
+4. Perishable food items should be removed from rooms.
+5. Windows and doors must be properly secured.
+
+Room inspections will be conducted between 2 January and 4 January 2027.
+
+Students staying on campus during the vacation must complete the separate stay-registration process by 29 December 2026.
+
+For assistance, contact your respective hostel warden.
+
+Regards,\
+Office of Hostel Administration\
+VIT Chennai
+
+\\========================================
+
+From: codingclub\@vit.ac.in\
+Subject: CodeSprint 2027 – 24-Hour Hackathon Announcement
+
+Hello Developers!
+
+Ready to turn your ideas into something real?
+
+The Coding Club is excited to announce CodeSprint 2027, a 24-hour student hackathon.
+
+**Event Details:**
+
+Date: 16–17 January 2027\
+Venue: Technology Tower, VIT Chennai\
+Team Size: 2–4 members\
+Participation Fee: Free
+
+**Problem Domains:**
+
+- Artificial Intelligence.
+- Web and Mobile Development.
+- Sustainability and Smart Cities.
+- Healthcare Technology.
+- Blockchain and FinTech.
+
+**Event Highlights:**
+
+- 24-hour development challenge.
+- Mentorship sessions.
+- Technical workshops.
+- Project demonstrations.
+- Exciting prizes worth ₹50,000.
+
+Team registration closes on 10 January 2027.
+
+Participants must bring their laptops and university ID cards.
+
+Whether you're a beginner or an experienced developer, come build something interesting!
+
+Regards,\
+Coding Club Organizing Committee\
+VIT Chennai
+
+\\========================================
+
+From: controller.exams\@vit.ac.in\
+Subject: Winter Semester 2026–27 – Revised Examination Seating Arrangement
+
+Dear Students,
+
+The seating arrangement for the upcoming Winter Semester examinations has been revised due to a change in examination hall allocation.
+
+Students are requested to check their updated room numbers through the VTOP portal before appearing for their examinations.
+
+Please note the following:
+
+- Database Management Systems – AB2, Room 301–308
+- Operating Systems – AB3, Room 201–206
+- Computer Networks – AB1, Room 401–405
+- Theory of Computation – AB2, Room 401–406
+
+The revised seating plan will be effective from 5 January 2027.
+
+Students must occupy only their assigned seats. Any discrepancies should be reported to the examination office at least 24 hours before the respective examination.
+
+Regards,\
+Office of the Controller of Examinations\
+VIT Chennai
+
+\\========================================
+
+From: noreply\@vtop.vit.ac.in\
+Subject: Examination Hall Ticket Generated Successfully
+
+Dear Student,
+
+Your Winter Semester 2026–27 examination hall ticket has been generated successfully.
+
+You can download the document by logging into VTOP and navigating to Academics → Examination → Hall Ticket.
+
+Please verify your name, registration number, photograph and examination details.
+
+If any information is incorrect, submit a correction request to the academic office before 2 January 2027.
+
+This is an automated notification. Please do not reply.
+
+VTOP Administration
+
+\\========================================
+
+From: results\@vit.ac.in\
+Subject: Results Published – Continuous Assessment Test 2
+
+Dear Students,
+
+The results of CAT-2 examinations have been published on the student portal.
+
+You can now access your subject-wise marks and faculty remarks.
+
+Students who wish to request a re-evaluation must submit the prescribed form within three working days of result publication.
+
+The re-evaluation fee and applicable instructions are available on VTOP.
+
+Please contact your respective course faculty for any clarification regarding marks.
+
+Regards,\
+Academic Examination Division
+
+\\========================================
+
+From: exam.coordinator\@vit.ac.in\
+Subject: Urgent: Change in French FAT Examination Timing
+
+Hello Everyone,
+
+Please note that the French FAT examination scheduled for 12 January 2027 has been shifted.
+
+**Revised Schedule:**
+
+Date: 13 January 2027\
+Time: 9:00 AM – 11:00 AM\
+Venue: TT Block, Room 205
+
+The examination syllabus remains unchanged.
+
+Students are requested to check their updated hall ticket before the examination.
+
+Regards,\
+Foreign Languages Department
+
+\\========================================
+
+From: prof.rahul\@vit.ac.in\
+Subject: Your Mini Project Repository Is Missing the Final Documentation
+
+Hi Students,
+
+While reviewing the mini project submissions, I noticed that several groups have uploaded their source code without the final documentation.
+
+Please update your GitHub repositories with the following:
+
+1. Project overview and objectives.
+2. System architecture diagram.
+3. Technologies and libraries used.
+4. Installation instructions.
+5. Screenshots of the working application.
+
+The revised submission deadline is 24 December 2026, 11:59 PM.
+
+You do not need to upload the source code again if your existing repository is complete.
+
+Regards,\
+Dr. Rahul Verma\
+Project Course Coordinator
+
+\\========================================
+
+From: assignment.notifications\@vit.ac.in\
+Subject: Moodle Reminder: Computer Networks Lab Record Submission
+
+Dear Students,
+
+Your Computer Networks Lab Record submission is due on 23 December 2026.
+
+Make sure all completed experiments are signed by your respective lab instructors before uploading the scanned PDF.
+
+Submissions must be uploaded under the Lab Record section on Moodle.
+
+Late uploads will not be considered without faculty approval.
+
+Regards,\
+Computer Networks Laboratory
+
+\\========================================
+
+From: project.guide\@vit.ac.in\
+Subject: Need to discuss your Smart Parking project design
+
+Hey Team,
+
+I went through the latest version of your Smart Parking project.
+
+The basic functionality looks fine, but I would like you to reconsider how the system handles multiple vehicles entering simultaneously.
+
+Please prepare the following before our next discussion:
+
+- Updated database schema.
+- Flowchart for slot allocation.
+- Explanation of how duplicate vehicle numbers are handled.
+
+I would also like to conduct a short interview with each group member to understand their individual contributions to the project.
+
+Let's meet in my cabin on 26 December at 2:30 PM.
+
+Regards,\
+Prof. S. Nair
+
+\\========================================
+
+From: events\@iitguwahati.ac.in\
+Subject: National Student Symposium on Emerging Technologies – Call for Participation
+
+Dear Students,
+
+The Department of Computer Science is pleased to announce the National Student Symposium on Emerging Technologies 2027.
+
+The symposium aims to bring together students interested in research, innovation and emerging technological developments.
+
+**Event Details:**
+
+Date: 16–17 January 2027\
+Venue: Academic Complex Auditorium\
+Mode: Hybrid
+
+Students can participate through:
+
+- Research paper presentations.
+- Poster demonstrations.
+- Technical discussions.
+- Interactive research sessions.
+
+The registration deadline for paper presentations is 28 December 2026.
+
+Selected abstracts will be notified by 5 January 2027. Final presentation slides must be submitted by 12 January.
+
+Undergraduate students are welcome to participate.
+
+Regards,\
+Symposium Organizing Committee
+
+\\========================================
+
+From: scienceforum\@vit.ac.in\
+Subject: Guest Lecture: Quantum Computing and the Future of Information Processing
+
+Dear Students,
+
+The School of Advanced Sciences is organizing a guest lecture by Dr. Meera Iyer, Research Scientist at the Centre for Quantum Technologies.
+
+The session will introduce the fundamental principles of quantum computing and discuss its potential applications.
+
+**Date:** 29 December 2026\
+**Time:** 3:30 PM\
+**Venue:** AB1 Auditorium
+
+Topics include quantum bits, superposition, quantum gates and quantum algorithms.
+
+No prior knowledge of quantum mechanics is required.
+
+Students interested in mathematics, computer science and physics are encouraged to attend.
+
+Regards,\
+Science Forum\
+VIT Chennai
+
+\\========================================
+
+From: ieee.studentbranch\@vit.ac.in\
+Subject: Hands-on Technical Workshop – Introduction to PCB Design
+
+Hello Everyone,
+
+The IEEE Student Branch is conducting a two-day practical workshop on printed circuit board design.
+
+Participants will learn how to design a basic PCB using KiCad, prepare circuit layouts and understand the manufacturing process.
+
+**Schedule:**
+
+Day 1 – 27 December 2026\
+Introduction to circuit diagrams and component libraries.
+
+Day 2 – 28 December 2026\
+PCB routing, design verification and Gerber file generation.
+
+Venue: Electronics Laboratory, AB3\
+Timing: 10:00 AM – 4:00 PM
+
+Registration Fee: ₹200
+
+Participants should bring their laptops. Basic electronics knowledge is recommended.
+
+Only 35 seats are available. Registration closes on 25 December.
+
+Regards,\
+IEEE Student Branch
+
+\\========================================
+
+From: culturalcommittee\@vit.ac.in\
+Subject: Kalakriti 2027 – A Celebration of Art, Music and Culture
+
+Dear VITians,
+
+The Cultural Committee is excited to announce Kalakriti 2027, our annual celebration of creativity and student talent.
+
+This year, the event will feature music performances, theatre, poetry, painting competitions and traditional dance presentations.
+
+**Event Dates:** 13–15 February 2027\
+**Venue:** Outdoor Amphitheatre and Anna Auditorium
+
+Students can register individually or as teams.
+
+Competition categories include:
+
+- Solo singing.
+- Group dance.
+- Short-film making.
+- Street play.
+- Digital art.
+- Creative writing.
+
+The registration deadline is 20 January 2027.
+
+Winners will receive certificates and exciting prizes.
+
+For participation guidelines and event rules, visit the university events page.
+
+See you at Kalakriti!
+
+Cultural Committee\
+VIT Chennai
+
+\\========================================
+
+From: photography.club\@vit.ac.in\
+Subject: Photo of the Month – Winter Campus Edition
+
+Hi Everyone!
+
+The Photography Club is hosting its monthly photography competition.
+
+This month's theme is "Shades of Winter".
+
+Capture anything that represents the season on campus, whether it's architecture, nature, people or everyday student life.
+
+**Submission Guidelines:**
+
+- One photograph per participant.
+- No heavily edited or AI-generated images.
+- Submit in JPEG format.
+- Include a short caption.
+
+Submissions close on 30 December 2026.
+
+The winning photographs will be displayed in the Student Activity Centre.
+
+Happy clicking!
+
+Photography Club Team
+
+\\========================================
+
+From: gamingclub\@vit.ac.in\
+Subject: VIT Gaming Arena – FIFA and Valorant Tournament Registration
+
+What's up gamers?
+
+We're organizing an inter-hostel gaming competition next weekend!
+
+Games:
+
+- Valorant – 5v5
+- EA Sports FC – 1v1
+
+Dates: 9–10 January 2027\
+Venue: Student Activity Centre\
+Registration closes: 5 January.
+
+Bring your own peripherals if you have preferred equipment.
+
+Teams must complete registration through the Gaming Club Discord server.
+
+Prizes will be announced at the opening ceremony.
+
+See you in the arena!
+
+VIT Gaming Club
+
+\\========================================
+
+From: hostel.warden.men\@vit.ac.in\
+Subject: Important: Fire Safety Inspection in Men's Hostel
+
+Dear Residents,
+
+A scheduled fire safety inspection will be conducted across all men's hostel blocks.
+
+Inspection Schedule:
+
+- Block A: 26 December, 9:00 AM onwards.
+- Block B: 26 December, 2:00 PM onwards.
+- Block C: 27 December, 9:00 AM onwards.
+- Block D: 27 December, 2:00 PM onwards.
+
+The inspection team will check smoke detectors, fire extinguishers, emergency exits and electrical safety arrangements.
+
+Residents are requested to keep their rooms accessible during the inspection.
+
+Please do not obstruct corridors or emergency staircases with luggage, footwear or personal belongings.
+
+Your cooperation is appreciated.
+
+Regards,\
+Men's Hostel Administration
+
+\\========================================
+
+From: hostel.maintenance\@vit.ac.in\
+Subject: AC Servicing Schedule – Women's Hostel Blocks
+
+Dear Residents,
+
+Routine air-conditioning maintenance will be carried out in the women's hostel blocks starting next week.
+
+Technicians will visit rooms according to the following schedule:
+
+Block M: 28 December\
+Block N: 29 December\
+Block P: 30 December
+
+Maintenance hours will be between 10:00 AM and 5:00 PM.
+
+Residents are requested to cooperate with the maintenance staff and ensure that access to the AC units is not obstructed.
+
+For complaints regarding malfunctioning units, submit a request through the hostel maintenance portal.
+
+Thank you,\
+Hostel Maintenance Office
+
+\\========================================
+
+From: library.notifications\@vit.ac.in\
+Subject: Your Library Membership Is Due for Renewal
+
+Dear Student,
+
+Your Central Library membership is scheduled to expire on 31 December 2026.
+
+To continue using borrowing and digital library services, please renew your membership through the library portal.
+
+The renewal process is free for currently enrolled students.
+
+Students with outstanding books or unpaid fines must clear their dues before renewal.
+
+For assistance, visit the library circulation desk between 9:00 AM and 5:00 PM.
+
+Regards,\
+Central Library Administration
+
+\\========================================
+
+From: digital.library\@vit.ac.in\
+Subject: New IEEE and Springer Journals Available Through University Access
+
+Dear Students and Faculty,
+
+The university library has expanded its digital academic collection.
+
+Students can now access additional research publications from IEEE Xplore and SpringerLink using their university credentials.
+
+The new collection includes journals and conference proceedings related to:
+
+- Artificial Intelligence.
+- Computer Networks.
+- Electronics.
+- Mechanical Engineering.
+- Data Science.
+- Applied Mathematics.
+
+Remote access is also available through the university digital library portal.
+
+A short demonstration on accessing research papers will be conducted at the Central Library on 23 December at 4:00 PM.
+
+Regards,\
+Digital Library Services
+
+\\========================================
+
+From: academics.cse\@vit.ac.in\
+Subject: Faculty Advisor Allocation – Spring Semester 2027
+
+Dear Students,
+
+The faculty advisor allocation list for the upcoming semester has been published.
+
+Students should log in to VTOP and check their assigned faculty advisor under the Academics section.
+
+Your faculty advisor will assist with:
+
+- Course registration queries.
+- Curriculum planning.
+- Credit completion status.
+- Academic performance discussions.
+- General academic concerns.
+
+Students are requested to contact their assigned advisor before making changes to their registered courses.
+
+The first advisor interaction is scheduled during the first week of January.
+
+Regards,\
+School of Computer Science
+
+\\========================================
+
+From: attendance.office\@vit.ac.in\
+Subject: Attendance Data Correction Window Now Open
+
+Dear Students,
+
+The attendance correction facility for the current semester is now available.
+
+If you notice any discrepancy between your actual attendance and the records displayed on VTOP, you may submit a correction request.
+
+The facility will remain open until 27 December 2026.
+
+Please attach supporting documents where applicable. Requests without sufficient information may be rejected.
+
+Course faculty approval is mandatory before the correction is reflected in the system.
+
+Regards,\
+Academic Records Office
+
+\\========================================
+
+From: dean.students\@vit.ac.in\
+Subject: University Circular: Revised Campus Entry Regulations
+
+Dear Students,
+
+With effect from 1 January 2027, revised campus entry regulations will be implemented.
+
+All students are required to carry their university ID cards while entering the campus.
+
+The following instructions will apply:
+
+1. Digital ID cards displayed through the official student application will be accepted.
+2. Visitors must complete entry registration at the main gate.
+3. Students returning after approved late-night outings must follow the hostel entry procedure.
+4. Lost ID cards must be reported to the administrative office immediately.
+
+Students are advised to familiarize themselves with the revised guidelines.
+
+The complete circular is available on the university website.
+
+Regards,\
+Office of the Dean of Students\
+VIT Chennai
+
+\\========================================
+
+From: eco.club\@vit.ac.in\
+Subject: Volunteers Needed for Campus Sustainability Drive
+
+Hey everyone,
+
+The Eco Club is organizing a campus clean-up and tree-planting activity this Sunday.
+
+We need volunteers to help with planting, waste segregation and awareness activities.
+
+**Date:** 27 December 2026\
+**Time:** 7:00 AM – 10:30 AM\
+**Meeting Point:** Main Gate
+
+Gloves, saplings and cleaning equipment will be provided.
+
+No prior experience is needed. Just bring your enthusiasm!
+
+If you'd like to participate, register through our club form by Saturday evening.
+
+Certificates will be provided to participating volunteers.
+
+Eco Club Team
+
+\\========================================
+
+From: literarysociety\@vit.ac.in\
+Subject: Open Mic Evening – Poetry, Stories and Music
+
+Hello VITians,
+
+Feeling creative? Come spend an evening sharing your talent!
+
+The Literary Society is hosting an open mic event featuring poetry, storytelling, acoustic music and stand-up performances.
+
+You can perform in English, Hindi, Tamil, Bengali or any other language.
+
+**Date:** 28 December 2026\
+**Time:** 5:30 PM onwards\
+**Venue:** Student Activity Centre
+
+Each participant will get up to five minutes on stage.
+
+Entry is free for students. Audience members do not need to register.
+
+Performers should complete the registration form by 26 December.
+
+See you there!
+
+Literary Society
+
+\\========================================
+
+From: arjun.student\@gmail.com\
+Subject: Did you save the CN notes from yesterday?
+
+Bro,
+
+I think I left my Computer Networks notebook in the lab yesterday.
+
+Did you happen to see it? It's the black one with a small sticker on the cover.
+
+Also, are you coming to the hostel mess tonight? A few of us are planning to order something after dinner.
+
+I still haven't figured out subnetting properly. We should sit together sometime this week.
+
+Let me know.
+
+Arjun
+
+\\========================================
+
+From: riya.personal\@gmail.com\
+Subject: Photos from the weekend!
+
+Heyyy!
+
+I finally uploaded all the pictures from our Mahabalipuram trip.
+
+There are around 120 photos in the shared folder, including the ones from the beach and the café.
+
+The sunset pictures actually turned out better than I expected.
+
+Check them whenever you're free. Also, send me the group photo from your phone because mine came out blurry.
+
+Let's plan another trip after the semester exams!
+
+Riya
+
+\\========================================
+
+From: updates\@medium.com\
+Subject: Your Weekly Reading List – AI, Programming and Technology
+
+Hello Reader,
+
+Here are some stories selected for your weekly reading digest.
+
+**This week's recommendations:**
+
+- Why small language models are becoming increasingly popular.
+- Understanding memory management in modern programming languages.
+- A beginner's guide to distributed databases.
+- The mathematics behind recommendation systems.
+- How open-source communities maintain large software projects.
+
+Your reading history suggests an interest in programming, technology and artificial intelligence.
+
+Explore the latest stories whenever you have time.
+
+Happy Reading,\
+Medium Editorial Team
+
+\\========================================
+
+From: offers\@dominos.co.in\
+Subject: Your Weekend Just Got Cheesy 🍕
+
+Hey there!
+
+Your weekend cravings deserve something special.
+
+Enjoy exciting offers on selected pizzas this week.
+
+Use code WEEKEND20 to get a discount on eligible orders.
+
+Offer valid until 27 December 2026.
+
+Order through the Domino's application or website. Terms and conditions apply.
+
+Team Domino's India
+
+\\========================================
+
+From: finance.office\@vit.ac.in\
+Subject: Outstanding Semester Dues – Payment Required
+
+Dear Student,
+
+Our records indicate that a portion of your semester fee remains unpaid.
+
+Please log in to VTOP and review your current account statement.
+
+The outstanding amount must be cleared by 30 December 2026 to avoid additional late payment charges.
+
+Available payment methods include:
+
+- UPI.
+- Net banking.
+- Debit and credit cards.
+
+After successful payment, please download the receipt for your records.
+
+If you have already completed the transaction, kindly allow up to 24 hours for the payment status to update.
+
+Regards,\
+Finance and Accounts Office
+
+\\========================================
+
+From: scholarships\@vit.ac.in\
+Subject: Merit Scholarship Applications – Spring Semester 2027
+
+Dear Students,
+
+Applications are invited for the university Merit Scholarship for the Spring Semester 2027.
+
+Students with outstanding academic performance may apply for financial assistance under the university scholarship scheme.
+
+**Eligibility Criteria:**
+
+- Minimum CGPA of 9.0.
+- No active backlogs.
+- Regular enrolment in the current academic programme.
+- Compliance with university scholarship regulations.
+
+Applicants must submit:
+
+1. Latest semester grade report.
+2. Fee payment receipt.
+3. Scholarship application form.
+4. Bank account details.
+
+The application deadline is 6 January 2027.
+
+Shortlisted applications will undergo document verification. Scholarship decisions will be communicated through the student portal.
+
+For clarification regarding eligibility or documentation, contact the Scholarship Office.
+
+Regards,\
+Scholarship and Student Welfare Department
+
+\\========================================
+
+From: sports.office\@vit.ac.in\
+Subject: Inter-Hostel Badminton Championship – Team Selection Results
+
+Dear Participants,
+
+The results of the inter-hostel badminton team selection trials have been finalized.
+
+Congratulations to all students who have been selected to represent their respective hostel blocks.
+
+The selected players must attend the first practice session on 28 December 2026 at 6:00 AM.
+
+**Practice Venue:** Indoor Sports Complex.
+
+Students who are unable to attend must inform the sports coordinator in advance.
+
+The championship will begin on 4 January 2027.
+
+The complete team list is displayed on the Sports Office notice board.
+
+Regards,\
+Department of Physical Education
+
+\\========================================
+
+From: recreation\@vit.ac.in\
+Subject: Campus Marathon 2027 – Save the Date!
+
+Dear VITians,
+
+Get your running shoes ready!
+
+The annual Campus Marathon is scheduled for 10 January 2027.
+
+This year's event includes three categories:
+
+- 3 KM Fun Run.
+- 5 KM Open Run.
+- 10 KM Endurance Challenge.
+
+Starting Point: Main Academic Block\
+Reporting Time: 5:30 AM
+
+All registered participants will receive a participation T-shirt and a completion certificate.
+
+Registration closes on 5 January 2027.
+
+Water stations and medical support will be available along the route.
+
+We look forward to seeing you at the starting line!
+
+Campus Recreation Committee
+
+\\========================================
+
+From: student.welfare\@vit.ac.in\
+Subject: Notice: Winter Vacation Student Support Services
+
+Dear Students,
+
+Please note that selected university support services will operate on reduced hours during the winter vacation.
+
+The revised schedule is as follows:
+
+| Service                | Operating Hours |
+| ---------------------- | --------------- |
+| Medical Centre         | 9 AM – 5 PM     |
+| Central Library        | 9 AM – 6 PM     |
+| Accounts Office        | 10 AM – 4 PM    |
+| Student Welfare Office | 10 AM – 3 PM    |
+
+The university emergency helpline will remain operational throughout the vacation.
+
+Students staying on campus are requested to follow the applicable hostel and campus guidelines.
+
+We wish everyone a safe and enjoyable winter break.
+
+Regards,\
+Office of Student Welfare
+
+\\========================================
+
+From: research.cell\@vit.ac.in\
+Subject: Undergraduate Research Project – Faculty Discussion Schedule
+
+Dear Students,
+
+The university research cell is coordinating faculty discussions for students who have submitted proposals under the Undergraduate Research Initiative.
+
+Your proposal titled "Low-Cost Environmental Monitoring Using IoT Sensors" has been assigned to the Department of Electronics.
+
+A short academic interview with the faculty review panel will be conducted to understand your research objectives and proposed methodology.
+
+**Schedule:**
+
+Date: 4 January 2027\
+Time: 11:30 AM\
+Venue: AB3, Faculty Meeting Room 2
+
+Please bring a printed copy of your proposal and any preliminary experimental results.
+
+This discussion is part of the academic research evaluation process and does not concern employment or recruitment.
+
+Regards,\
+Undergraduate Research Cell\
+VIT Chennai
